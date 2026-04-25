@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sky-50 text-slate-800 antialiased;
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-6xl px-4 py-16 md:px-8;
+}
+
+.glass {
+  @apply rounded-2xl border border-white/30 bg-white/80 backdrop-blur-md shadow-soft;
+}
